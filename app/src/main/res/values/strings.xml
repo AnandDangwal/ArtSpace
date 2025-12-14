@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">ArtSpace</string>
+    <string name="MonaLisaTitle">Portrait of Mona Lisa</string>
+    <string name="MonaLisaArtist">Leonardo da Vinci</string>
+    <string name="MonaLisaYear">(1503)</string>
+    <string name="CouplesTitle">I am dying for this experience!</string>
+    <string name="CouplesArtist">Popat Lal</string>
+    <string name="CouplesYear">(456)</string>
+    <string name="IndumatiTitle">Do I look like an angle, Sweety?</string>
+    <string name="IndumatiArtist">B.R. Ambedkar</string>
+    <string name="IndumatiYear">(1780)</string>
+    <string name="KuchBhiTitle">Something that came out of my mind.</string>
+    <string name="KuchBhiArtist">Mike ic912</string>
+    <string name="KuchBhiYear">(3400)</string>
+    <string name="MeenaDeviTitle">Staring at the wall with her glasses.</string>
+    <string name="MeenaDeviArtist">Sharmila Tagore</string>
+    <string name="MeenaDeviYear">(1533)</string>
+    <string name="PainterSahabTitle">A painter in the studio</string>
+    <string name="PainterSahabArtist">Mahatma Gandhi</string>
+    <string name="PainterSahabYear">(1400)</string>
+    <string name="SwissGirlTitle">Beautiful and Charming Swiss Girl</string>
+    <string name="SwissGirlArtist">Ronan Zogratis</string>
+    <string name="SwissGirlYear">(1223)</string>
+</resources>
